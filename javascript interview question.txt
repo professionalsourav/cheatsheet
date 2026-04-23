@@ -1,0 +1,13 @@
+1.what is shalo copy and deep copy in javascript object ?
+
+2. what is "this" keyword in object ?
+
+3. what is currying in javascript ?
+
+4. what is call, apply, bind in javascript ?
+
+5. what is debouncing and throttling in javascript ?
+
+6. what is event bubbling ?
+
+7. what is shaloow copy and deep copy ?

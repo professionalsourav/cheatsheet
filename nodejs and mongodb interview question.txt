@@ -1,0 +1,46 @@
+process and process.next -nodejs
+
+agrregation disadnantage -mongodb
+
+higher order function in javascript 
+
+React.lazy() and Suspense - reactjs
+
+eventloop of nodejs
+
+child process in nodejs
+
+cluster in nodejs
+
+worker thread in nodejs
+
+recursive function in javascript
+
+server rendering and client side rendering in reactjs
+
+currying in js
+
+https://developers.eko.in/reference/e-kyc-using-biometric  -: rd capturing 
+
+https://www.md5online.org/md5-encrypt.html -: md5 encrypting   
+
+real time chat application
+
+push notification
+
+mongodb qurry
+
+
+1.single ton design pattern
+2.decorator in oops
+3.upsert in mongodb
+
+what is the difference between normal function and fat arrow function ?
+
+what is callby, bind in javascript ?
+
+what is this in object of javascript ?
+
+what is first class function in javascript ?
+
+what is stream in nodejs ?

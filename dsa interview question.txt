@@ -1,0 +1,9 @@
+1. question
+
+Write a program to check whether the given number is prime or not.
+Mention the time complexity of your program.
+
+2. question
+
+Let's say you have been given a random array of numbers,
+find out the occurrence of each and every number in that array.

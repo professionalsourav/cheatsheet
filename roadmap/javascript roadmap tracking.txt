@@ -1,0 +1,10 @@
+1.string      done
+
+2. loop       done
+
+3. function   
+
+4.array
+
+5. object
+

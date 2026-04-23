@@ -1,0 +1,227 @@
+//real dom
+
+//eccess element
+
+
+the element is called by document.getelementbyid("");
+
+the element is called by document.getelementbyclassName("");
+
+the element is called by document.getelementbytagname("");
+
+the element is called by document.QuerySelector(""); if multiple element having the same classname, it will target the first one
+
+the element is called by document.QuerySelectorAll("");
+
+
+these are the way , we can eccess all the selector.
+
+
+//modify the color and other css property with the help of DOM
+
+
+ const ugir = document.querySelector("#rueru");
+
+        console.log(ugir);
+
+        ugir.style.color = "red"
+     
+         ugir.style.background = "blue"
+
+
+targeting the single element with the help of Id
+
+
+//modify the css property with the help of class
+
+
+
+
+  const fyugieh = document.querySelectorAll(".gbwe");
+
+     
+
+      for(let i = 0; i< fyugieh.length; i++){
+
+         fyugieh[i].style.border = "1px solid black";
+
+      }
+
+         console.log(fyugieh);
+
+
+
+
+//creating element
+
+
+const heul = document.getElementsByTagName("ul");
+
+const catchul = document.querySelector("ul");
+
+
+const crli = document.createElement("li");
+
+
+
+catchul.append(crli);
+
+crli.innerText = "hello world"
+
+
+// modify attribute
+
+crli.setAttribute("id", "heading");
+
+crli.removeAttribute("id", "heading");
+
+
+const rtyu = document.querySelector("#heading");
+console.log(rtyu.getAttribute("id"));
+
+crli.classList.add("filmname");
+
+crli.classList.remove("filmname");
+
+console.log(crli.classList.contains("filmname"))
+
+
+
+
+
+
+//remove element
+
+crli.remove()
+
+
+//parent node traversal
+
+
+const parentno = document.querySelector("#heading");
+
+console.log(parentno.parentNode.parentNode);
+console.log(parentno.parentElement.parentElement);
+
+const html = document.documentElement;
+console.log(html.parentNode);
+
+
+
+//child traversal
+console.log(parentno.childNodes[0]);
+ 
+
+const sert = document.querySelector("ul");
+
+console.log(sert.childNodes);
+
+sert.childNodes[1].style.color = "blue"
+
+
+const sour = document.querySelector("ul");
+
+console.log(sour.children);
+console.log(sour.firstElementChild);
+console.log(sour.lastElementChild);
+
+
+
+
+
+
+//event listener syntax
+
+//element.addEventListener("click", function)
+
+const butto = document.querySelector(".btn-1");
+
+butto.addEventListener("click", ()=> {alert("i love life")})
+
+
+const butto2 = document.querySelector(".btn-2");
+
+
+
+butto2.addEventListener("click", sorav);
+
+function sorav (){
+    alert("but i don't")
+};
+
+
+const butoo3 = document.querySelector(".btn-3")
+
+
+
+
+butoo3.addEventListener("mouseover", function(){
+
+    butoo3.style.color = "red"
+    
+})
+
+
+butoo3.addEventListener("mouseout", function () {
+  butoo3.style.color = "white";
+});
+
+
+
+
+
+
+
+butoo3.addEventListener("mouseover", function () {
+     
+
+    var back = document.querySelector(".box-3");
+
+
+  
+     back.style.backgroundColor = "blue";
+  
+});
+
+
+
+
+//conditional eventlistening
+
+
+const revel = document.querySelector(".reveal-btn");
+
+
+
+
+    var conta = document.querySelector(".hidden-content");
+
+revel.addEventListener("click", function(){
+    
+    
+    revel.style.display = "none"
+
+
+
+
+    conta.style.display = "block"
+});
+
+
+
+//event propagation
+
+
+
+it has three phases
+
+1. event capturing
+2. target
+3. event bubbling
+
+
+
+//event delegation
+
+
+

@@ -1,0 +1,19 @@
+1.nested routing done
+
+2.lazy loading and suspanse done
+
+3.fetching data
+
+4.props and component, children, nested component, state uplifting
+  form, validation, controlled and uncontrolled component
+
+5.hookes, costume hooks
+
+6. private routing and role base routing
+
+6.Dry principle(hoc, render props)
+
+7.redux toolkit, redux saga, redux thunk
+
+
+
